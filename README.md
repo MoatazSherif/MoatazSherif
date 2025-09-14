@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Moataz Elsharaby
 
-<!--
-**MoatazSherif/MoatazSherif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎮 VR & Game Developer | Unity Expert | XR Specialist
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 💻 Over 3 years experience in VR/Game Development
+- 🎯 Currently developing VR/AR solutions at Digital Pen
+- 🔧 Expertise in Unity, C#, and XR Development
+- 📱 Experienced in cross-platform mobile game development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- Unity3D & XR Development
+- C# Programming
+- VR/AR Development
+- Mobile Game Development
+- Git Version Control
+- UI/UX Design
+
+### 📫 Connect with Me
+- 📧 Email: motazsherif126@gmail.com
+- 🔗 LinkedIn: [Moataz Sherif](https://www.linkedin.com/in/moataz-sherif-a1923414b/)
+
+### 📊 GitHub Stats
+![Moataz GitHub stats](https://github-readme-stats.vercel.app/api?username=MoatazSherif&show_icons=true&theme=radical)
